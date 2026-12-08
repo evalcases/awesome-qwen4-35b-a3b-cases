@@ -9,7 +9,7 @@ A same-prompt bench video of two single-file SaaS landing pages, with Qwen4-35B-
 | Models | [Qwen4-35B-A3B](../README.md) vs [GPT-6 Luna](https://www.evalcases.com/models/gpt-6-luna) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@intheworldofai](https://x.com/intheworldofai) |
-| Original post | 42k views · 724 likes · 28 reposts · 39 replies (as of 2026-12-07) |
+| Original post | 43k views · 724 likes · 28 reposts · 152 bookmarks · 40 replies (as of 2026-12-08) |
 
 ## Side-by-side output
 
