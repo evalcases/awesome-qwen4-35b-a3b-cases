@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/qwen4-35b-a3b"><img src="assets/banner.png" width="100%" alt="Qwen4-35B-A3B examples &amp; prompts on VibeBench"></a>
+
 # Awesome Qwen4-35B-A3B cases: examples & prompts
 
 The best real-world Qwen4-35B-A3B outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
