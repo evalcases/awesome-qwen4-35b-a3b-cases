@@ -13,9 +13,9 @@ iamcheyan had a local Qwen4-35B-A3B 6-bit model make a 64-second short called Me
 
 ## Output
 
-[![Qwen4-35B-A3B Short Film Mechanical Life — play on EvalCases](https://files.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life/x-image-e279e2d0d1a7.jpg)](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
+[![Qwen4-35B-A3B Short Film Mechanical Life — watch on EvalCases](https://files.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life/x-image-e279e2d0d1a7.jpg)](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life) · [Video file](https://files.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life/x-video-827d387819e5.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
 
 ---
 [Original post](https://x.com/iamcheyan/status/2129580670850887901) by @iamcheyan · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)

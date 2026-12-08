@@ -13,9 +13,9 @@ A same-prompt bench video of two single-file SaaS landing pages, with Qwen4-35B-
 
 ## Side-by-side output
 
-[![Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages — play on EvalCases](https://files.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing/x-image-44754bab9455.jpg)](https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing)
+[![Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages — watch on EvalCases](https://files.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing/x-image-44754bab9455.jpg)](https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing) · [Video file](https://files.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing/x-video-bfb3a2d7dc04.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing)
 
 ## What the author said
 

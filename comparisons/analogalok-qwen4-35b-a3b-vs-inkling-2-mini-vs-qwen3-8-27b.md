@@ -24,9 +24,9 @@ The same two Three.js prompts, a realistic car and a Statue of Liberty, each in 
 
 ## Side-by-side output
 
-[![Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty — play on EvalCases](https://files.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b/x-image-97bae1cdb116.jpg)](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
+[![Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty — watch on EvalCases](https://files.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b/x-image-97bae1cdb116.jpg)](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b) · [Video file](https://files.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b/x-video-d28dbd173e2f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
 
 ## What the author said
 

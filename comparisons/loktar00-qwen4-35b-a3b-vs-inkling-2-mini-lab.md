@@ -14,9 +14,9 @@ A split comparison of the same isometric laboratory with a glowing specimen tank
 
 ## Side-by-side output
 
-[![Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab — play on EvalCases](https://files.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab/x-image-af35cf231428.jpg)](https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab)
+[![Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab — watch on EvalCases](https://files.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab/x-image-af35cf231428.jpg)](https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab) · [Video file](https://files.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab/x-video-ae6399513979.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab)
 
 ## What the author said
 
