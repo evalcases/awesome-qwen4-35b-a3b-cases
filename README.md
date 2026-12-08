@@ -6,11 +6,12 @@ The best real-world Qwen4-35B-A3B outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-04  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-35b-a3b
 
-## Cases (1)
+## Cases (2)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life"><img src="assets/thumbs/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg" width="200" alt="Qwen4-35B-A3B Short Film Mechanical Life"></a><br><a href="cases/iamcheyan-qwen4-35b-a3b-mechanical-life.md">Qwen4-35B-A3B Short Film Mechanical Life</a> · 👍 100</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xbakeer-qwen4-35b-a3b-voxel-generation"><img src="assets/thumbs/0xbakeer-qwen4-35b-a3b-voxel-generation.jpg" width="200" alt="Qwen4-35B-A3B Voxel Generation Showcase"></a><br><a href="cases/0xbakeer-qwen4-35b-a3b-voxel-generation.md">Qwen4-35B-A3B Voxel Generation Showcase</a> · 👍 91</td>
 </tr>
 </table>
 
