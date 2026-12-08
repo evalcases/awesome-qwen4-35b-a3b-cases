@@ -1,16 +1,16 @@
 # Awesome Qwen4-35B-A3B cases
 
-The best real-world Qwen4-35B-A3B outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the work on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Qwen4-35B-A3B outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Alibaba Cloud  
 **Released:** 2026-12-04  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-35b-a3b
 
-## Works (1)
+## Cases (1)
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life"><img src="assets/thumbs/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg" width="200" alt="Qwen4-35B-A3B Short Film Mechanical Life"></a><br><a href="cases/iamcheyan-qwen4-35b-a3b-mechanical-life.md">Qwen4-35B-A3B Short Film Mechanical Life</a> · ❤️ 100</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life"><img src="assets/thumbs/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg" width="200" alt="Qwen4-35B-A3B Short Film Mechanical Life"></a><br><a href="cases/iamcheyan-qwen4-35b-a3b-mechanical-life.md">Qwen4-35B-A3B Short Film Mechanical Life</a> · 👍 100</td>
 </tr>
 </table>
 
@@ -20,20 +20,20 @@ Qwen4-35B-A3B side by side with other models. Each comparison also appears in th
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing"><img src="assets/thumbs/woai-qwen4-35b-vs-gpt-6-luna-landing.jpg" width="200" alt="Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages"></a><br><a href="comparisons/woai-qwen4-35b-vs-gpt-6-luna-landing.md">Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages</a> · ❤️ 724</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego"><img src="assets/thumbs/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.jpg" width="200" alt="Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1"></a><br><a href="comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md">Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1</a> · ❤️ 265</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab"><img src="assets/thumbs/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab"></a><br><a href="comparisons/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab.md">Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab</a> · ❤️ 198</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b"><img src="assets/thumbs/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty"></a><br><a href="comparisons/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.md">Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty</a> · ❤️ 144</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing"><img src="assets/thumbs/woai-qwen4-35b-vs-gpt-6-luna-landing.jpg" width="200" alt="Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages"></a><br><a href="comparisons/woai-qwen4-35b-vs-gpt-6-luna-landing.md">Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages</a> · 👍 724</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego"><img src="assets/thumbs/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.jpg" width="200" alt="Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1"></a><br><a href="comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md">Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1</a> · 👍 265</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab"><img src="assets/thumbs/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab"></a><br><a href="comparisons/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab.md">Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab</a> · 👍 198</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b"><img src="assets/thumbs/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty"></a><br><a href="comparisons/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.md">Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty</a> · 👍 144</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · ❤️ 107</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 107</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good works: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 
-Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a work removed, [open an issue](https://github.com/evalcases/awesome-qwen4-35b-a3b-cases/issues/new).
+Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a case removed, [open an issue](https://github.com/evalcases/awesome-qwen4-35b-a3b-cases/issues/new).
