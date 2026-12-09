@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b
 
 The same two Three.js prompts, a realistic car and a Statue of Liberty, each in a single HTML file, were run locally on Qwen4-35B-A3B, Inkling 2 Mini, and Qwen3.8 27B. The author says Qwen4 ships a clean 3D scene after a few thousand think tokens, while Qwen3.8 burns 59k think tokens and writes 40KB of code.
 
@@ -24,9 +24,9 @@ The same two Three.js prompts, a realistic car and a Statue of Liberty, each in 
 
 ## Side-by-side output
 
-[![Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty — watch on VibeBench](https://files.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b/x-image-97bae1cdb116.jpg)](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
+[![Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty — watch on EvalCases](https://files.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b/x-image-97bae1cdb116.jpg)](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
 
 ## What the author said
 
@@ -37,6 +37,6 @@ The same two Three.js prompts, a realistic car and a Statue of Liberty, each in 
 > Judge the renders yourself 👇
 
 ---
-[Original post](https://x.com/analogalok/status/2128738127779099054) by @analogalok · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
+[Original post](https://x.com/analogalok/status/2128738127779099054) by @analogalok · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-35b-a3b-cases/issues/new)._

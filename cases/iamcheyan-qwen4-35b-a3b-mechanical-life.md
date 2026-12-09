@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B Short Film Mechanical Life
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life
 
 iamcheyan had a local Qwen4-35B-A3B 6-bit model make a 64-second short called Mechanical Life over nearly five hours, with 198 responses and 193 tool calls, then fixed an FFmpeg one-frame export bug to get a 960x540 30 fps film.
 
@@ -13,11 +13,11 @@ iamcheyan had a local Qwen4-35B-A3B 6-bit model make a 64-second short called Me
 
 ## Output
 
-[![Qwen4-35B-A3B Short Film Mechanical Life — watch on VibeBench](../assets/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg)](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
+[![Qwen4-35B-A3B Short Film Mechanical Life — watch on EvalCases](../assets/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg)](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
 
 ---
-[Original post](https://x.com/iamcheyan/status/2129580670850887901) by @iamcheyan · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
+[Original post](https://x.com/iamcheyan/status/2129580670850887901) by @iamcheyan · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-35b-a3b-cases/issues/new)._
