@@ -9,7 +9,7 @@ iamcheyan had a local Qwen4-35B-A3B 6-bit model make a 64-second short called Me
 | Model | [Qwen4-35B-A3B](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@iamcheyan](https://x.com/iamcheyan) |
-| Original post | 40k views · 100 likes · 5 reposts · 55 bookmarks · 17 replies (as of 2026-12-08) |
+| Original post | 67k views · 124 likes · 11 reposts · 73 bookmarks · 18 replies (as of 2026-12-08) |
 
 ## Output
 

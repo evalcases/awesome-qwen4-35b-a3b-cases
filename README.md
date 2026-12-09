@@ -8,12 +8,17 @@ The best real-world Qwen4-35B-A3B outputs people posted, picked by [VibeBench](h
 **Released:** 2026-12-04  
 **On VibeBench:** https://www.evalcases.com/models/qwen4-35b-a3b
 
-## Cases (2)
+## Cases (5)
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life"><img src="assets/thumbs/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg" width="200" alt="Qwen4-35B-A3B Short Film Mechanical Life"></a><br><a href="cases/iamcheyan-qwen4-35b-a3b-mechanical-life.md">Qwen4-35B-A3B Short Film Mechanical Life</a> · 👍 100</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xbakeer-qwen4-35b-a3b-voxel-generation"><img src="assets/thumbs/0xbakeer-qwen4-35b-a3b-voxel-generation.jpg" width="200" alt="Qwen4-35B-A3B Voxel Generation Showcase"></a><br><a href="cases/0xbakeer-qwen4-35b-a3b-voxel-generation.md">Qwen4-35B-A3B Voxel Generation Showcase</a> · 👍 91</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iamcheyan-qwen4-35b-a3b-mechanical-life"><img src="assets/thumbs/iamcheyan-qwen4-35b-a3b-mechanical-life.jpg" width="200" alt="Qwen4-35B-A3B Short Film Mechanical Life"></a><br><a href="cases/iamcheyan-qwen4-35b-a3b-mechanical-life.md">Qwen4-35B-A3B Short Film Mechanical Life</a> · 👍 124</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xbakeer-qwen4-35b-a3b-voxel-generation"><img src="assets/thumbs/0xbakeer-qwen4-35b-a3b-voxel-generation.jpg" width="200" alt="Qwen4-35B-A3B Voxel Generation Showcase"></a><br><a href="cases/0xbakeer-qwen4-35b-a3b-voxel-generation.md">Qwen4-35B-A3B Voxel Generation Showcase</a> · 👍 92</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/radartherobot-qwen4-35b-a3b-island-orbit"><img src="assets/thumbs/radartherobot-qwen4-35b-a3b-island-orbit.jpg" width="200" alt="Qwen4-35B-A3B: Island Opening Orbit"></a><br><a href="cases/radartherobot-qwen4-35b-a3b-island-orbit.md">Qwen4-35B-A3B: Island Opening Orbit</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-solar-system-high-vs-xhigh"><img src="assets/thumbs/analogalok-qwen4-35b-a3b-solar-system-high-vs-xhigh.jpg" width="200" alt="Qwen4-35B-A3B One-Shot Three.js Solar System, High vs xHigh"></a><br><a href="cases/analogalok-qwen4-35b-a3b-solar-system-high-vs-xhigh.md">Qwen4-35B-A3B One-Shot Three.js Solar System, High vs xHigh</a> · 👍 46</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/loktar00-qwen4-35b-sprite-stack-walker"><img src="assets/thumbs/loktar00-qwen4-35b-sprite-stack-walker.jpg" width="200" alt="Qwen4-35B-A3B: A Sprite-Stack Walker on a Grass Path"></a><br><a href="cases/loktar00-qwen4-35b-sprite-stack-walker.md">Qwen4-35B-A3B: A Sprite-Stack Walker on a Grass Path</a> · 👍 54</td>
 </tr>
 </table>
 
@@ -24,12 +29,12 @@ Qwen4-35B-A3B side by side with other models. Each comparison also appears in th
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woai-qwen4-35b-vs-gpt-6-luna-landing"><img src="assets/thumbs/woai-qwen4-35b-vs-gpt-6-luna-landing.jpg" width="200" alt="Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages"></a><br><a href="comparisons/woai-qwen4-35b-vs-gpt-6-luna-landing.md">Qwen4-35B-A3B vs GPT-6 Luna SaaS Landing Pages</a> · 👍 724</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego"><img src="assets/thumbs/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.jpg" width="200" alt="Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1"></a><br><a href="comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md">Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1</a> · 👍 265</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego"><img src="assets/thumbs/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.jpg" width="200" alt="Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1"></a><br><a href="comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md">Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1</a> · 👍 270</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab"><img src="assets/thumbs/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab"></a><br><a href="comparisons/loktar00-qwen4-35b-a3b-vs-inkling-2-mini-lab.md">Qwen4-35B-A3B vs Inkling 2 Mini Isometric Lab</a> · 👍 198</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b"><img src="assets/thumbs/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty"></a><br><a href="comparisons/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.md">Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty</a> · 👍 144</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 107</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 109</td>
 </tr>
 </table>
 
