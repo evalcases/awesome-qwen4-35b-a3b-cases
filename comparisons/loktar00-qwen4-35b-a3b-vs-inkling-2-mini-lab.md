@@ -10,7 +10,7 @@ A split comparison of the same isometric laboratory with a glowing specimen tank
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@loktar00](https://x.com/loktar00) |
-| Original post | 12k views · 198 likes · 7 reposts · 37 bookmarks · 20 replies (as of 2026-12-08) |
+| Original post | 12k views · 198 likes · 7 reposts · 37 bookmarks · 20 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 
