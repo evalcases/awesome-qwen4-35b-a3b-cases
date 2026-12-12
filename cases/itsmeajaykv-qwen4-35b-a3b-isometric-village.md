@@ -10,7 +10,7 @@ ItsmeAjayKV shares a one-shot isometric village diorama by Qwen4-35B-A3B: a wall
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | One-shot |
 | Author | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) |
-| Original post | 9.8k views · 54 likes · 1 reposts · 14 bookmarks · 6 replies (as of 2026-12-09) |
+| Original post | 10k views · 54 likes · 1 reposts · 14 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -10,7 +10,7 @@ The same two Three.js prompts, a realistic car and a Statue of Liberty, each in 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | One-shot, Three.js |
 | Author | [@analogalok](https://x.com/analogalok) |
-| Original post | 44k views · 145 likes · 4 reposts · 57 bookmarks · 22 replies (as of 2026-12-11) |
+| Original post | 44k views · 145 likes · 4 reposts · 57 bookmarks · 21 replies (as of 2026-12-12) |
 
 ## Prompt
 

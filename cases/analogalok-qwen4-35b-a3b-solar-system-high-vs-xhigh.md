@@ -10,7 +10,7 @@ Analogalok gave Qwen4-35B-A3B the same one-shot Three.js prompt at high and xhig
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | One-shot, Three.js |
 | Author | [@analogalok](https://x.com/analogalok) |
-| Original post | 5.9k views · 46 likes · 2 reposts · 18 bookmarks · 5 replies (as of 2026-12-09) |
+| Original post | 6k views · 47 likes · 2 reposts · 19 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Prompt
 
