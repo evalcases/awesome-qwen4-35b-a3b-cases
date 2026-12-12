@@ -10,7 +10,7 @@ loktar00 gave Qwen 4 35b his sprite-stack animation reference code; it produced 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Canvas |
 | Author | [@loktar00](https://x.com/loktar00) |
-| Original post | 2.1k views · 55 likes · 2 reposts · 9 bookmarks · 3 replies (as of 2026-12-11) |
+| Original post | 2.2k views · 55 likes · 2 reposts · 9 bookmarks · 3 replies (as of 2026-12-12) |
 
 ## Output
 
