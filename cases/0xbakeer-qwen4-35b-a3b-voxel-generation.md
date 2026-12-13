@@ -10,7 +10,7 @@
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Voxel |
 | Author | [@0xBakeer](https://x.com/0xBakeer) |
-| Original post | 15k views · 93 likes · 6 reposts · 29 bookmarks · 11 replies (as of 2026-12-12) |
+| Original post | 15k views · 93 likes · 6 reposts · 29 bookmarks · 11 replies (as of 2026-12-13) |
 
 ## Output
 
