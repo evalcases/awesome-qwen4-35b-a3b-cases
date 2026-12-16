@@ -35,7 +35,7 @@ Qwen4-35B-A3B side by side with other models. Each comparison also appears in th
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b"><img src="assets/thumbs/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.jpg" width="200" alt="Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty"></a><br><a href="comparisons/analogalok-qwen4-35b-a3b-vs-inkling-2-mini-vs-qwen3-8-27b.md">Qwen4-35B-A3B vs Inkling 2 Mini vs Qwen3.8 27B: Car and Statue of Liberty</a> · 👍 146</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 110</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 109</td>
 </tr>
 </table>
 
