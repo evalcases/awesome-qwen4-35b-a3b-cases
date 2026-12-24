@@ -8,7 +8,7 @@ The best real-world Qwen4-35B-A3B outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-04  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-35b-a3b
 
-## Cases (6)
+## Cases (7)
 
 <table>
 <tr>
@@ -18,6 +18,7 @@ The best real-world Qwen4-35B-A3B outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/analogalok-qwen4-35b-a3b-solar-system-high-vs-xhigh"><img src="assets/thumbs/analogalok-qwen4-35b-a3b-solar-system-high-vs-xhigh.jpg" width="200" alt="Qwen4-35B-A3B One-Shot Three.js Solar System, High vs xHigh"></a><br><a href="cases/analogalok-qwen4-35b-a3b-solar-system-high-vs-xhigh.md">Qwen4-35B-A3B One-Shot Three.js Solar System, High vs xHigh</a> · 👍 47</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chip-layout-diagram-local-qwen4-35b-a3b"><img src="assets/thumbs/chip-layout-diagram-local-qwen4-35b-a3b.jpg" width="200" alt="4-Bit Octagonal LC DCO Chip Layout SVG"></a><br><a href="cases/chip-layout-diagram-local-qwen4-35b-a3b.md">4-Bit Octagonal LC DCO Chip Layout SVG</a> · 👍 46</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/itsmeajaykv-qwen4-35b-a3b-isometric-village"><img src="assets/thumbs/itsmeajaykv-qwen4-35b-a3b-isometric-village.jpg" width="200" alt="Qwen4-35B-A3B: Isometric Medieval Market Town"></a><br><a href="cases/itsmeajaykv-qwen4-35b-a3b-isometric-village.md">Qwen4-35B-A3B: Isometric Medieval Market Town</a> · 👍 54</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/loktar00-qwen4-35b-sprite-stack-walker"><img src="assets/thumbs/loktar00-qwen4-35b-sprite-stack-walker.jpg" width="200" alt="Qwen4-35B-A3B: A Sprite-Stack Walker on a Grass Path"></a><br><a href="cases/loktar00-qwen4-35b-sprite-stack-walker.md">Qwen4-35B-A3B: A Sprite-Stack Walker on a Grass Path</a> · 👍 55</td>
 </tr>
