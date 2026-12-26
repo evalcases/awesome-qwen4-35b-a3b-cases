@@ -9,7 +9,7 @@ A real chip layout drawing of a 4-bit thermometer-coded 3-turn octagonal LC DCO,
 | Model | [Qwen4-35B-A3B](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@Tanatonium](https://x.com/Tanatonium) |
-| Original post | 6k views · 46 likes · 3 reposts · 19 bookmarks · 1 replies (as of 2026-12-25) |
+| Original post | 6.1k views · 46 likes · 3 reposts · 20 bookmarks · 1 replies (as of 2026-12-26) |
 
 ## Prompt
 
