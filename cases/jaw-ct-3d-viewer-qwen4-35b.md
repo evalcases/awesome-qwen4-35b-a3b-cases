@@ -10,7 +10,7 @@ A four-panel WebGL2 viewer for jaw CT scans, built locally by Qwen4-35B-A3B on a
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Tags | WebGL / WebGPU |
 | Author | [@redp314](https://x.com/redp314) |
-| Original post | 18k views · 225 likes · 17 reposts · 89 bookmarks · 29 replies (as of 2026-12-31) |
+| Original post | 18k views · 225 likes · 17 reposts · 89 bookmarks · 29 replies (as of 2027-01-01) |
 
 ## Output
 
